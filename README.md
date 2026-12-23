@@ -13,8 +13,8 @@
 ## What it does
 
 - **Costumes with an opening for the face**: drag one onto a photo in Messages and size it with two fingers
-- **Hats, beards, antlers and glasses** for people, **hoods, collars and bows** for cats and dogs
-- **Lights, snow, ribbons and greetings** for the rest of the picture, and small characters that reply for you
+- **Hats, beards, antlers and glasses** for people, **Santa hats, collars and bows** for cats and dogs
+- **Lights, snow, bows and gift tags** for the rest of the picture, and small characters and greetings to reply with
 - **Private by design**: no accounts, no ads, no analytics, no data collection
 
 ## How to use
